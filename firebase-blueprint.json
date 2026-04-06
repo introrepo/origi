@@ -1,0 +1,39 @@
+{
+  "entities": {
+    "Request": {
+      "title": "Request",
+      "description": "An external request received by the server.",
+      "type": "object",
+      "properties": {
+        "method": {
+          "type": "string",
+          "description": "The HTTP method used (GET, POST, etc.)"
+        },
+        "headers": {
+          "type": "object",
+          "description": "The request headers"
+        },
+        "body": {
+          "type": "string",
+          "description": "The request body (serialized JSON or raw text)"
+        },
+        "origin": {
+          "type": "string",
+          "description": "The origin of the request"
+        },
+        "timestamp": {
+          "type": "string",
+          "format": "date-time",
+          "description": "When the request was received"
+        }
+      },
+      "required": ["method", "timestamp"]
+    }
+  },
+  "firestore": {
+    "requests": {
+      "schema": { "$ref": "Request" },
+      "description": "Collection of received external requests."
+    }
+  }
+}

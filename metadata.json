@@ -1,0 +1,5 @@
+{
+  "name": "External Request Receiver",
+  "description": "A full-stack application to receive and display external cross-origin requests in real-time.",
+  "requestFramePermissions": []
+}
